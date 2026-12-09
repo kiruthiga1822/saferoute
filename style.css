@@ -1,0 +1,37 @@
+body { background: linear-gradient(180deg, #e8f1ff 0%, #f6f0ff 100%); background-attachment: fixed; color: #2c3e50; min-height: 100vh; }
+.page { display: none; }
+.page.active { display: block; }
+
+/* colour theme */
+.nav-grad { background: linear-gradient(90deg, #1a365d, #2b6cb0 60%, #2c7a7b); }
+.hero { background: linear-gradient(135deg, #2b6cb0, #6b46c1); color: #fff; }
+.title-c { color: #2b3a8c; font-weight: 700; }
+.btn-primary { background: #2b6cb0; border-color: #2b6cb0; }
+.btn-primary:hover { background: #6b46c1; border-color: #6b46c1; }
+.sos-btn { background: linear-gradient(90deg, #e53e3e, #c53030); border: 0; letter-spacing: .5px; }
+.card { border: 0; border-radius: 12px; overflow: hidden; }
+.card-header { border: 0; }
+.nav-link.active { color: #ffd54f !important; font-weight: 600; }
+
+/* home module cards - each a different colour */
+.mod { border-top: 5px solid; transition: transform .15s; }
+.mod:hover { transform: translateY(-4px); }
+.home-module-link:focus-visible { outline: 3px solid #2b6cb0; outline-offset: 3px; border-radius: 12px; }
+.mod0 { border-color: #2b6cb0; } .mod1 { border-color: #e53e3e; } .mod2 { border-color: #2f855a; }
+.mod3 { border-color: #d69e2e; } .mod4 { border-color: #6b46c1; } .mod5 { border-color: #2c7a7b; }
+
+/* dashboard stat cards */
+.stat-card { border-left: 5px solid; }
+.stat-card .num { font-size: 1.8rem; font-weight: 700; }
+#stats > div:nth-child(1) .stat-card { border-color: #2f855a; } #stats > div:nth-child(1) .num { color: #2f855a; }
+#stats > div:nth-child(2) .stat-card { border-color: #e53e3e; } #stats > div:nth-child(2) .num { color: #e53e3e; }
+#stats > div:nth-child(3) .stat-card { border-color: #d69e2e; } #stats > div:nth-child(3) .num { color: #b7791f; }
+#stats > div:nth-child(4) .stat-card { border-color: #6b46c1; } #stats > div:nth-child(4) .num { color: #6b46c1; }
+
+/* routes */
+.route-banner { height: 70px; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 1.2rem; }
+.safe { color: #2f855a; } .medium { color: #b7791f; } .risky { color: #c53030; }
+.bg-safe { background: linear-gradient(90deg, #2f855a, #48bb78); }
+.bg-medium { background: linear-gradient(90deg, #b7791f, #ecc94b); }
+.bg-risky { background: linear-gradient(90deg, #c53030, #fc8181); }
+.table { --bs-table-bg: #fff; }
